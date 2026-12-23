@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roylax1337.github.io/EeveeAntiCensor/sitemap.xml
